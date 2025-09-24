@@ -101,10 +101,52 @@ if submitted:
 # Footer
 st.markdown(
     """
-    <hr>
-    <div style='text-align:center; color: #6366f1;'>
-        <b>Powered by Taher & Google Generative AI</b>
-    </div>
+    <style>
+    /* Main container background */
+    .main {
+        background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); /* dark blue-gray gradient */
+        border-radius: 20px;
+        padding: 2rem;
+        box-shadow: 0 4px 32px rgba(0,0,0,0.5);
+        color: #f1f5f9; /* light text color */
+    }
+
+    /* Title and subtitles text color */
+    .css-1v3fvcr h1, .css-1v3fvcr h2, .css-1v3fvcr h3 {
+        color: #f8fafc; /* bright white */
+        font-weight: bold;
+    }
+
+    /* TextArea and TextInput styling */
+    .stTextInput>div>div>input,
+    .stTextArea>div>div>textarea {
+        border-radius: 10px;
+        border: 2px solid #3b82f6;
+        background-color: #1e293b; /* dark input background */
+        color: #f1f5f9; /* light text */
+    }
+
+    /* Button styling */
+    .stButton>button {
+        background: linear-gradient(90deg, #3b82f6 0%, #06b6d4 100%);
+        color: white;
+        border-radius: 10px;
+        font-weight: bold;
+    }
+
+    /* Dropdown styling */
+    .stSelectbox>div>div>div>div {
+        border-radius: 10px;
+        border: 2px solid #3b82f6;
+        background-color: #1e293b;
+        color: #f1f5f9;
+    }
+
+    /* Markdown text color */
+    .stMarkdown p, .stMarkdown li {
+        color: #f1f5f9;
+    }
+    </style>
     """,
     unsafe_allow_html=True
 )
